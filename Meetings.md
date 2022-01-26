@@ -12,9 +12,9 @@ Upcoming meetings:
 
 ## Meeting Notes (Current Year)
 - [T 2022-01-25](SSE_WG-20220125)
-- T 2022-01-18 <call cancelled>
+- T 2022-01-18 - call cancelled
 - [T 2022-01-11](WG_Meeting-2022-01-11)
-- T 2022-01-04 <call cancelled>
+- T 2022-01-04 - call cancelled
 
 
 ## Meeting Notes (Archive)
