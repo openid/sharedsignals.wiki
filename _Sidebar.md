@@ -1,4 +1,2 @@
-## Home
-
-## Meetings
+[[Home]]
 [[Meetings]]
