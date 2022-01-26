@@ -5,16 +5,15 @@ Every other Tuesday (starting 1/4/22) at 18:00 UTC (13:00 ET, 10:00 PT, [time zo
 
 Upcoming meetings:
 
-
-* [T 2022-01-25](SSE_WG-20220125) (Adoption Work)
-* T 2022-02-01 (Spec Work)
-* T 2022-02-08 (Adoption Work)
+- T 2022-02-01 (Spec Work)
+- T 2022-02-08 (Adoption Work)
 
 
 
 ## Meeting Notes (Current Year)
+- [T 2022-01-25](SSE_WG-20220125)
 - T 2022-01-18 <call cancelled>
-- [T 2022-01-11](SSE_WG-20220111)
+- [T 2022-01-11](WG_Meeting-2022-01-11)
 - T 2022-01-04 <call cancelled>
 
 
