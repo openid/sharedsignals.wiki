@@ -18,6 +18,6 @@ Upcoming meetings:
 
 
 ## Meeting Notes (Archive)
-- [2021-12-14](https://bitbucket.org/openid/risc/wiki/SSE_WG-20211214)
+- [2021-12-14](WG_Meeting-2021-12-14)
 
 ## Presentations and Events
