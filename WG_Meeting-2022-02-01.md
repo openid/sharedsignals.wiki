@@ -15,6 +15,8 @@
 * Website content
 
 ## Notes
+
+### Intros and Reintros
 * George Fletcher involved in RISC way back when it first started
   * Community elected board member
   * Formerly with Yahoo, now with Capital One
@@ -22,7 +24,7 @@
 * Randie interested in incorporating this spec into their IAM product
   * Randie works for WSO2
 
-* Stream ID Discussion
+### Stream ID Discussion
   * Transmitter Metadata configuration does not include "event supported" or stream-specific info, so it may be unchanged with the addition of multiple streams.
 
   * Shayne's proposal about multiple streams
@@ -48,9 +50,12 @@
   * All other endpoints get an optional "stream_id" parameter
   * Shayne to share the document. Use the Github discussion board
 * Does MS support SSE in production? Not that we know of as of this time.
-* Github transition: Everyone seems OK with it, so we will switch the repository link to Github
+
+### Github transition
+  * Everyone seems OK with it, so we will switch the repository link to Github
   * Who can approve Github requests? Probably co-chairs. Tim to confirm
-* Website discussion:
+
+### Website discussion
   * General contents of Atul's proposal are good, but we need to fine tune it with the target audience in mind
   * Should we have introductory content for non-technical people. E.g. what is a Transmitter or Receiver
   * Tom can produce two videos if required
