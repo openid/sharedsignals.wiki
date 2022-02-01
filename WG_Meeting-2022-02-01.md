@@ -15,6 +15,9 @@
 * Website content
 
 ## Notes
+
+### Intros and Reintros
+
 * George Fletcher involved in RISC way back when it first started
 * Community elected board member
 * Formerly with Yahoo, now with Capital One
@@ -22,9 +25,9 @@
 * Randie interested in incorporating this spec into their IAM product
 * Randie works for WSO2
 
-* Slack channel link: https://join.slack.com/t/oidf/shared_invite/zt-11hmgy0k2-ODFu15iyGuPMmInN3ch_7w
+* Slack channel link: unicast email Tim or Atul for an invite
 
-* Stream ID Discussion
+### Stream ID Discussion
 * Transmitter Metadata configuration does not include "event supported" or stream-specific info, so it may be unchanged with the addition of multiple streams.
 
 * Shayne's proposal about multiple streams
