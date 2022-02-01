@@ -5,7 +5,7 @@ Every other Tuesday (starting 1/4/22) at 18:00 UTC (13:00 ET, 10:00 PT, [time zo
 
 ### Upcoming meetings:
 
-- T 2022-02-01 (Spec Work)
+- [T 2022-02-01](WG_Meeting-2022-02-01) (Spec Work)
 - T 2022-02-08 (Adoption Work)
 
 
