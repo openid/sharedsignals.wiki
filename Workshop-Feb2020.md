@@ -135,3 +135,15 @@ For authorization, we should read the FastFed specification to see how they thin
   - Deadline: One week before IIW
 - Move our discussions to the bi-weekly RISC call
   - https://openid.net/wg/sse/
+
+# Artifact: "Subject Identifiers for CAEP.docx"
+The following subject types are required to implement the scenarios detailed in CAEP.
+
+1. Browser Session
+2. Federation Session
+3. 
+4. Device
+5. Device assignment (i.e. a unique identifier representing a specific user on a specific device)
+6.	App
+
+All RISC subject identifiers
