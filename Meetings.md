@@ -5,7 +5,7 @@ Every other Tuesday (starting 3/8/22) at 18:00 UTC (13:00 ET, 10:00 PT, [time zo
 
 ### Upcoming meetings:
 - T 2022-03-01 (NO CALL)
-- T 2022-03-08
+- [T 2022-03-08](https://github.com/openid/sse/wiki/WG_Meeting-2022-03-08)
 
 ## Meeting Notes (Current Year)
 - [T 2022-02-22](WG_Meeting-2022-02-22)
