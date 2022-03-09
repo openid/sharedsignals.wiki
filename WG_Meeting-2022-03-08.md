@@ -18,6 +18,7 @@
 * Tim Cappalli (Microsoft)
 * Rifaat Shekh-Yusef (Okta)
 * Lee Tschetter (Okta)
+* Gail Hodges (OpenID Foundation)
 
 ## Notes
 * Intro:
