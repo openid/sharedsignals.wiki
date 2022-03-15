@@ -8,6 +8,7 @@
 * Nancy Cam Winget (Cisco)
 * Martin Gallo (SecureAuth)
 * Tom Sato (VeriClouds)
+* Lee Tschetter (Okta)
 * Gail Hodges (OpenID Foundation)
 
 ## Agenda
