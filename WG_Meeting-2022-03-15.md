@@ -1,13 +1,14 @@
 # Out-of-turn meeting for Cybersecurity applications
 
 ## Attendees
-Atul Tulshibagwale (SGNL)
-Stefan Duernberger (Cisco)
-Jason Garbis (Appgate)
-Tim Cappalli (Microsoft)
-Nancy Cam Winget (Cisco)
-Martin Gallo (SecureAuth)
-Tom Sato (VeriClouds)
+* Atul Tulshibagwale (SGNL)
+* Stefan Duernberger (Cisco)
+* Jason Garbis (Appgate)
+* Tim Cappalli (Microsoft)
+* Nancy Cam Winget (Cisco)
+* Martin Gallo (SecureAuth)
+* Tom Sato (VeriClouds)
+* Gail Hodges (OpenID Foundation)
 
 ## Agenda
 * Review [Sharing Cybersecurity Signals](https://docs.google.com/document/d/1tmMqiXNB-lW9HXIzrivOvaFSts23zAzKLWPcSD740kE/edit?usp=sharing) doc
