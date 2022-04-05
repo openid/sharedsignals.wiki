@@ -4,10 +4,10 @@ Every other Tuesday (starting 3/8/22) at 18:00 UTC (13:00 ET, 10:00 PT, [time zo
 [Meeting Join Link](https://global.gotomeeting.com/join/576653581)
 
 ### Upcoming meetings:
-- [T 2022-04-05](WG_Meeting-2022-04-05)
+- [T 2022-04-05](https://hackmd.io/@oidf-wg-sse/wg-meeting-2022_04_05)
 
 ## Meeting Notes (Current Year)
-- [T 2022-03-22](WG_Meeting-2022-03-22)
+- [T 2022-03-22](https://hackmd.io/@oidf-wg-sse/wg-meeting-2022_03_22)
 - [T 2022-03-15](WG_Meeting-2022-03-15) - Out of turn meeting for discussing Cybersecurity applications of SSE
 - [T 2022-03-08](WG_Meeting-2022-03-08)
 - [T 2022-02-22](WG_Meeting-2022-02-22)
