@@ -4,6 +4,7 @@ Every other Tuesday (starting 3/8/22) at 18:00 UTC (13:00 ET, 10:00 PT, [time zo
 [Meeting Join Link](https://global.gotomeeting.com/join/576653581)
 
 ### Upcoming meetings:
+- [T 2022-04-19](https://hackmd.io/@oidf-wg-sse/wg-meeting-20220419)
 - [T 2022-04-05](https://hackmd.io/@oidf-wg-sse/wg-meeting-2022_04_05)
 
 ## Meeting Notes (Current Year)
