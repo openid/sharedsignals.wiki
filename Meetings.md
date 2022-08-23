@@ -4,9 +4,10 @@ Every other Tuesday (starting 3/8/22) at 17:00 UTC (13:00 ET, 10:00 PT, [time zo
 [Meeting Join Link](https://global.gotomeeting.com/join/576653581)
 
 ### Upcoming meetings:
-- [T 2022-08-23](https://hackmd.io/@oidf-wg-sse/wg-meeting-20220823)
+- [T 2022-09-06](https://hackmd.io/@oidf-wg-sse/wg-meeting-20220906)
 
 ## Meeting Notes (Current Year)
+- [T 2022-08-23](https://hackmd.io/@oidf-wg-sse/wg-meeting-20220823)
 - [T 2022-08-09](https://hackmd.io/@oidf-wg-sse/wg-meeting-20220809)
 - T 2022-07-26: CANCELLED
 - [T 2022-07-12](https://hackmd.io/@oidf-wg-sse/wg-meeting-20220712)
