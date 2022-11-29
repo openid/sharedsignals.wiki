@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ical.marudot.com//iCal Event Maker
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+LAST-MODIFIED:20201011T015911Z
+TZURL:http://tzurl.org/zoneinfo-outlook/America/New_York
+X-LIC-LOCATION:America/New_York
+BEGIN:DAYLIGHT
+TZNAME:EDT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZNAME:EST
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTAMP:20221129T182440Z
+UID:1669746254722-42843@ical.marudot.com
+DTSTART;TZID=America/New_York:20221129T130000
+RRULE:FREQ=WEEKLY;INTERVAL=2;BYDAY=TU
+DTEND;TZID=America/New_York:20221129T140000
+SUMMARY:OpenID SSF Working Group Meeting
+DESCRIPTION:Calendar invite version: 20221129\n\nJoin from your computer\, tablet or smartphone.\nhttps://global.gotomeeting.com/join/576653581\n\nNotes are here: https://bitbucket.org/openid/risc/wiki/Home\n\n\nYou can also dial in using your phone.\nUnited States: +1 (312) 757-3119\n\nAccess Code: 576-653-581\n\nMore phone numbers:\nAustralia: +61 2 9091 7603\nAustria: +43 7 2088 0716\nBelgium: +32 28 08 4372\nCanada: +1 (647) 497-9380\nDenmark: +45 69 91 84 58\nFinland: +358 931 58 1773\nFrance: +33 170 950 590\nGermany: +49 721 6059 6510\nIreland: +353 15 133 006\nItaly: +39 0 699 26 68 65\nNetherlands: +31 208 080 759\nNew Zealand: +64 9 974 9579\nNorway: +47 21 04 30 59\nSpain: +34 931 76 1534\nSweden: +46 852 500 691\nSwitzerland: +41 435 0026 89\nUnited Kingdom: +44 20 3713 5011
+LOCATION:https://global.gotomeeting.com/join/576653581
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:OpenID SSF Working Group Meeting
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
