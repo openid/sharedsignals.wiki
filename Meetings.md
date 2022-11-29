@@ -1,5 +1,5 @@
 ## Meeting Info
-Every other Tuesday (starting 3/8/22) at 17:00 UTC (13:00 ET, 10:00 PT, [time zone converter](https://www.timeanddate.com/worldclock/converter.html?iso=20220614T170000&p1=234&p2=220&p3=64&p4=43&p5=1440&p6=78&p7=16&p8=170&p9=776&p10=236&p11=248&p12=240))
+Every other Tuesday (starting 11/29/22) at 10:00 Pacific / 13:00 Eastern Time, [time zone converter](https://www.timeanddate.com/worldclock/converter.html?p1=234&p2=220&p3=64&p4=43&p5=1440&p6=78&p7=16&p8=170&p9=776&p10=236&p11=248&p12=240))
 
 [Meeting Join Link](https://global.gotomeeting.com/join/576653581)
 
