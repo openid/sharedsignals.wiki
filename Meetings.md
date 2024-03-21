@@ -7,7 +7,7 @@ Every other Tuesday (starting 11/29/22) at 10:00 Pacific / 13:00 Eastern Time
 
 ### Upcoming meetings:
 
-- [T 2024-04-02](https://hackmd.io/@oidf-wg-sse/wg-meeting-20240402)
+- [T 2024-04-02](https://hackmd.io/@oidf-wg-sse/wg-meeting-20240402/edit)
 
 ## Meeting Notes (Current Year)
 - [T 2024-03-19](https://hackmd.io/@oidf-wg-sse/wg-meeting-20240319)
