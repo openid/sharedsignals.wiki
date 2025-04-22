@@ -1,5 +1,5 @@
 ## Meeting Info
-Every other Tuesday (starting 11/29/22) at 10:00 Pacific / 13:00 Eastern Time
+Every Tuesday (starting 11/29/22) at 10:00 Pacific / 13:00 Eastern Time
 * [time zone converter](https://www.timeanddate.com/worldclock/converter.html?p1=234&p2=220&p3=64&p4=43&p5=1440&p6=78&p7=16&p8=170&p9=776&p10=236&p11=248&p12=240)
 * [ICS file](https://raw.githubusercontent.com/wiki/openid/sse/OpenID-SharedSignals-WGMeeting-v20230120.ics)
 
