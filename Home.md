@@ -4,4 +4,4 @@
 
 ## [Documents](https://github.com/openid/sse/wiki/Documents)
 
-## Meeting Notes
+## [Meeting Notes](https://github.com/openid/sharedsignals/wiki/Meeting-Notes)
