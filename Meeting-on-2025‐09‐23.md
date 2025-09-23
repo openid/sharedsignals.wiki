@@ -1,4 +1,7 @@
 # WG Meeting: 2025-09-23
+
+## Video Transcript
+- Video Transcript is available [here](https://zoom.us/rec/share/bkr_DZyMoHUZpgbdph8jgEZLDVPl_q5YWpsdFliZl0K2e6GY7ddxzbROAculnPtT.i50UvuQjh-CxCZYK?pwd=DG6pt6E8II4UXTl2yAAAIAAAADp1hVdNNgjwidf1gLgZ4BHvTqEU127WN0m6b1O2DJAsNDku6F-vDzmkoFCJ8cHmGzAwMDAwNA).
 ## Agenda
 - New notes archive
 - Co-chair nomination
