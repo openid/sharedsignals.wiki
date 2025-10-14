@@ -8,7 +8,7 @@ Every Tuesday (starting 11/29/22) at 10:00 Pacific / 13:00 Eastern Time
 ### Upcoming meetings:
 
 ## Meeting Notes (Current Year)
-- [2025-10-14]{https://github.com/openid/sharedsignals/wiki/Meeting-on-2025%E2%80%9010%E2%80%9014]
+- [2025-10-14](https://github.com/openid/sharedsignals/wiki/Meeting-on-2025%E2%80%9010%E2%80%9014)
 - [2025-09-23](https://github.com/openid/sharedsignals/wiki/Meeting-on-2025%E2%80%9009%E2%80%9023)
 - [2025-09-16](https://github.com/openid/sharedsignals/wiki/Meeting-on-2025%E2%80%9009%E2%80%9016)
 - [2025-09-09](https://hackmd.io/@oidf-wg-sse/wg-meeting-20250909)
