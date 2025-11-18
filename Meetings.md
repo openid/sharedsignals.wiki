@@ -6,6 +6,7 @@ Every Tuesday (starting 11/29/22) at 10:00 Pacific / 13:00 Eastern Time
 [Meeting Join Link](https://hackmd.io/@oidf-wg-sse/wg-meeting-20250923)
 
 ## Upcoming meetings:
+- [2025-11-18](https://hackmd.io/@oidf-wg-sse/wg-meeting-20251118/edit)
 
 ## Meeting Notes (Current Year)
 - [2025-11-11](https://github.com/openid/sharedsignals/wiki/WG%E2%80%90Meeting%E2%80%902025%E2%80%9011%E2%80%9011)
