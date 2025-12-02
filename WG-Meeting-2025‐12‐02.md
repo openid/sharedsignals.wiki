@@ -3,6 +3,7 @@
 - Interop spec items
 - Conformance Testing Update
 - Roadmap for 2026
+- Google UX Study Highlights
 
 ## Attendees
 - Atul Tulshibagwale (SGNL)
