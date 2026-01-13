@@ -1,4 +1,4 @@
-# WG Meeting: 2026-01-13
+
 ## Agenda
 - Review certification launch items:
     - Should we remove the status endpoint requirement from the interop spec ([PR #314](https://github.com/openid/sharedsignals/pull/314), [issue 318](https://github.com/openid/sharedsignals/issues/318))?
