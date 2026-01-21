@@ -73,5 +73,5 @@
  
 ## Action Items
 - Mike to go hunt down what Juliana is doing with eKYC / wallet / shared signals
-- Chairs to propose a way forward based off the discussion from the issue . . .
+- Chairs to propose a way forward based off the discussion from the issue . . .please comment here: https://github.com/openid/sharedsignals/issues/318
 - Yair to create a new issue for the device metadata discussion (https://github.com/openid/sharedsignals/issues/320)
