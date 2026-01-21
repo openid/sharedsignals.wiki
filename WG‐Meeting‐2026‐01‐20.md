@@ -40,7 +40,7 @@
 - (Apporva) https://github.com/openid/sharedsignals/issues/221 that's the issue for event data field . . .
 - https://oidf.slack.com/archives/C02Q0762E83/p1767896644198309 - slack comment to create an issue
        
-   ### Stream Status Update for Certification Tests
+   ### Stream Status Update for Certification Tests: https://github.com/openid/sharedsignals/issues/318
 - (Tushar) - see email from 20/1 to the mail list
      excerpt: 
     -   If a stream is paused the only way to unpause it is to update the stream.
