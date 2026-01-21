@@ -63,7 +63,7 @@
 - (Thomas) - if I don't have supprot for update and pause, then I can't test that part of the specification (can't check for no events from paused stream)
 - (Yair) - optionality is important here . . . but you can't force every transmitter. . .- 
 - (Gail) - we need to identify what is mandatory and optional (and what optional things HAVE to work if they're included)
-- (Apporva) - we were trying to avoid interoperability - interop spec was mandatory. 
+- (Apporva) - we were trying to avoid optionality - interop spec was mandatory. 
 
 
 ### WG Operating Model (Meeting Frequency, Spec Dev, Cert Dev)
