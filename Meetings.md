@@ -8,6 +8,7 @@ Every Tuesday (starting 11/29/22) at 10:00 Pacific / 13:00 Eastern Time
 ## Upcoming meetings:
 
 ## Meeting Notes (Current Year)
+- [2026-02-17](https://github.com/openid/sharedsignals/wiki/WG%E2%80%90Meeting%E2%80%902026%E2%80%9002%E2%80%9017)
 - [2026-02-10](https://github.com/openid/sharedsignals/wiki/WG-Meeting-2026%E2%80%9002%E2%80%9010)
 - [2026-02-04](https://github.com/openid/sharedsignals/wiki/WG-Meeting-2026%E2%80%9002%E2%80%9003)
 - [2026-01-20](https://github.com/openid/sharedsignals/wiki/WG%E2%80%90Meeting%E2%80%902026%E2%80%9001%E2%80%9020)
