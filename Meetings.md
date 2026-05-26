@@ -6,9 +6,9 @@ Every Tuesday (starting 11/29/22) at 10:00 Pacific / 13:00 Eastern Time
 [Meeting Join Link](https://zoom.us/j/98105195621?pwd=MjJmUUJ2dW9zRVp3NWtDQ3RpTzRadz09)
 
 ## Upcoming meetings:
-- [2026-05-26](https://hackmd.io/@oidf-wg-sse/wg-meeting-20260526/edit)
 
 ## Meeting Notes (Current Year)
+- [2026-05-26](https://github.com/openid/sharedsignals/wiki/2026%E2%80%9005%E2%80%9026)
 - [2026-05-19](https://github.com/openid/sharedsignals/wiki/2026%E2%80%9005%E2%80%9019)
 - [2026-05-12](https://github.com/openid/sharedsignals/wiki/2026%E2%80%9005%E2%80%9012)
 - [2026-05-05](https://github.com/openid/sharedsignals/wiki/2026%E2%80%9005%E2%80%9005)
