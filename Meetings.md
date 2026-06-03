@@ -8,7 +8,7 @@ Every Tuesday (starting 11/29/22) at 10:00 Pacific / 13:00 Eastern Time
 ## Upcoming meetings:
 
 ## Meeting Notes (Current Year)
-- [2026-06-03](https://github.com/openid/sharedsignals/wiki/2026%E2%80%9006%E2%80%9002)
+- [2026-06-02](https://github.com/openid/sharedsignals/wiki/2026%E2%80%9006%E2%80%9002)
 - [2026-05-26](https://github.com/openid/sharedsignals/wiki/2026%E2%80%9005%E2%80%9026)
 - [2026-05-19](https://github.com/openid/sharedsignals/wiki/2026%E2%80%9005%E2%80%9019)
 - [2026-05-12](https://github.com/openid/sharedsignals/wiki/2026%E2%80%9005%E2%80%9012)
