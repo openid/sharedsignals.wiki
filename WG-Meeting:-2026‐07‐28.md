@@ -1,7 +1,7 @@
 ## Agenda
 - Administrative:
-    - Contribution agreement
-    - Note Well
+    - [Contribution agreement](https://openid.net/intellectual-property/openid-foundation-contribution-agreements/)
+    - [Note Well](https://openid.net/wp-content/uploads/2025/06/OIDF_Groups-Activities-Events-Note-Well_Final_2025-06-12.pdf)
 - [CAEP Interop Profile review period has begun](https://openid.net/public-review-period-for-proposed-openid-caep-interoperbility-profile-final-specification/)
 - [Device management PR](https://github.com/openid/sharedsignals/pull/329) update
 - [WISE Proposal](https://identitymonk.github.io/openid-wise/) discussion in [issue 344](https://github.com/openid/sharedsignals/issues/344)
